@@ -1,0 +1,14 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.customsgrade/customsgrade",
+  "title": "CustomsGrade",
+  "description": "Any store link: which products to sell from a US warehouse, the saving, and 2026 US duty.",
+  "version": "2.2.0",
+  "websiteUrl": "https://customsgrade.com",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://customsgrade.com/api/mcp"
+    }
+  ]
+}
