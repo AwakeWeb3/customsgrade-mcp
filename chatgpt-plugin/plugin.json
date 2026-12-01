@@ -1,0 +1,54 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "customsgrade",
+  "version": "1.0.0",
+  "description": "Which products to sell from a US warehouse instead of posting from home, the monthly saving, and the 2026 US duty.",
+  "author": {
+    "name": "CustomsGrade",
+    "email": "hello@customsgrade.com",
+    "url": "https://customsgrade.com"
+  },
+  "homepage": "https://customsgrade.com",
+  "repository": "https://github.com/AwakeWeb3/customsgrade-mcp",
+  "license": "MIT",
+  "keywords": [
+    "customs",
+    "tariffs",
+    "US duty",
+    "ecommerce",
+    "cross-border",
+    "3PL",
+    "shipping"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "CustomsGrade",
+        "shortDescription": "Pay less to sell to the US",
+        "longDescription": "CustomsGrade helps brands in Australia, New Zealand, the UK, Canada and Europe sell to US customers for less.\n\nGive it a store link (Shopify, WooCommerce, BigCommerce and most other shops). It reads the public product pages, then compares two ways to reach a US customer for each product: posting each order from home, duty paid, or shipping stock in bulk to a US warehouse. For each product you get the cost per sale both ways, the monthly saving, the break-even sales volume and the 2026 US duty rate, with links to the official sources.\n\nWhat you can ask:\n- Which of my products should I sell from a US warehouse? (paste your store link)\n- What is the US duty on a product made in Australia?\n- What happens to my landed cost and margin if the US tariff on my products rises?\n- What documents do I need to import into the US?\n\nWho it is for: founders and operators of online brands outside the US who sell, or want to sell, to US customers.\n\nLimitations: every figure is a planning estimate, not customs, tax or legal advice. The warehouse result is shown as a range because US customs may not accept the factory price as the value; a licensed customs broker files entries and confirms classification and value. CustomsGrade does not sell shipping or warehousing, needs no sign-in, and only reads public store pages.",
+        "developerName": "CustomsGrade",
+        "category": "Business",
+        "capabilities": [
+          "Read a store's public product pages and prices from a store link",
+          "Compare posting from home with a US warehouse for each product",
+          "Show the monthly saving and break-even sales volume per product",
+          "Look up the 2026 US duty rate by product and country of origin",
+          "Simulate a US tariff change on landed cost and margin",
+          "List the documents needed to import into the US"
+        ],
+        "websiteURL": "https://customsgrade.com",
+        "supportURL": "https://customsgrade.com/support",
+        "privacyPolicyURL": "https://customsgrade.com/legal/privacy",
+        "termsOfServiceURL": "https://customsgrade.com/legal/terms",
+        "defaultPrompt": [
+          "Which products in my store should I sell from a US warehouse? My store is yourstore.com",
+          "What US duty would I pay on a wool throw made in New Zealand?",
+          "If US tariffs on my products rise 10 points, what happens to my margin?"
+        ],
+        "brandColor": "#2B1650",
+        "composerIcon": "./assets/composer-icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
