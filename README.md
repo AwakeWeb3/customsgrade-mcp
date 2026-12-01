@@ -8,6 +8,7 @@ For brands in Australia, New Zealand, the UK, Canada and Europe selling to US cu
 - **Sign-in:** none. Every tool is read-only and works on public data.
 - **Registry:** `com.customsgrade/customsgrade` in the [official MCP Registry](https://registry.modelcontextprotocol.io)
 - **Website:** [customsgrade.com](https://customsgrade.com) · **Agent docs:** [customsgrade.com/agents](https://customsgrade.com/agents)
+- **Glama:** [CustomsGrade on Glama](https://glama.ai/mcp/connectors/com.customsgrade/customsgrade) (health checks and tool scores)
 
 ## Connect
 
