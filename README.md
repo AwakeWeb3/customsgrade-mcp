@@ -12,7 +12,9 @@ For brands in Australia, New Zealand, the UK, Canada and Europe selling to US cu
 
 ## Connect
 
-**Claude** (web, desktop, mobile): Settings → Connectors → Add custom connector → paste `https://customsgrade.com/api/mcp`.
+[![Add to Cursor](https://cursor.com/deeplink/mcp-install-dark.svg)](https://cursor.com/install-mcp?name=customsgrade&config=eyJ1cmwiOiJodHRwczovL2N1c3RvbXNncmFkZS5jb20vYXBpL21jcCJ9) [![Install in VS Code](https://img.shields.io/badge/VS_Code-Install-0098FF?logo=visualstudiocode&logoColor=white)](https://vscode.dev/redirect/mcp/install?name=customsgrade&config=%7B%22type%22%3A%22http%22%2C%22url%22%3A%22https%3A//customsgrade.com/api/mcp%22%7D)
+
+**Claude** (web, desktop, mobile, Claude Code, Cowork): add CustomsGrade from the [Claude connectors directory](https://claude.ai/directory/cd448807-eadf-462c-bb41-5da6ac00a2f3).
 
 **Claude Code:**
 
@@ -20,7 +22,7 @@ For brands in Australia, New Zealand, the UK, Canada and Europe selling to US cu
 claude mcp add --transport http customsgrade https://customsgrade.com/api/mcp
 ```
 
-**Cursor, VS Code, Windsurf and other clients** (`mcp.json`):
+**Cursor, Windsurf, Cline and other clients** (`mcp.json`):
 
 ```json
 {
@@ -30,7 +32,21 @@ claude mcp add --transport http customsgrade https://customsgrade.com/api/mcp
 }
 ```
 
-**ChatGPT** (developer mode): add a connector with the same URL.
+**VS Code** (`.vscode/mcp.json`):
+
+```json
+{
+  "servers": {
+    "customsgrade": { "type": "http", "url": "https://customsgrade.com/api/mcp" }
+  }
+}
+```
+
+**Codex:** `codex mcp add customsgrade --url https://customsgrade.com/api/mcp`
+
+**Gemini CLI:** `gemini extensions install https://github.com/AwakeWeb3/customsgrade-mcp`
+
+**ChatGPT, Gemini, Perplexity and Le Chat:** add a custom connector (remote MCP server) and paste in `https://customsgrade.com/api/mcp`. No sign-in needed.
 
 No MCP client? The same answers are at `GET https://customsgrade.com/api/store-scan?url=yourstore.com` ([OpenAPI](https://customsgrade.com/openapi.json)).
 

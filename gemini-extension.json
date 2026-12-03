@@ -1,0 +1,11 @@
+{
+  "name": "customsgrade",
+  "version": "2.2.0",
+  "description": "Which products to sell from a US warehouse instead of posting from home, the monthly saving, and the 2026 US duty for each product.",
+  "contextFileName": "GEMINI.md",
+  "mcpServers": {
+    "customsgrade": {
+      "httpUrl": "https://customsgrade.com/api/mcp"
+    }
+  }
+}
