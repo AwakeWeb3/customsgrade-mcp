@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "customsgrade": {
+      "type": "http",
+      "url": "https://customsgrade.com/api/mcp"
+    }
+  }
+}
